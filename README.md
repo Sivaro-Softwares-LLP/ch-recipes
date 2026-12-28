@@ -42,3 +42,7 @@ Found a pattern that saved you during an incident? Open a PR. Include the "What 
 ## License
 
 MIT — see LICENSE file
+
+## Built by Sivaro Labs
+
+Maintained by [Sivaro Labs](https://sivarolabs.com/data/clickhouse/) — diagnostics-first ClickHouse, Kubernetes, and cloud infrastructure engineering.
